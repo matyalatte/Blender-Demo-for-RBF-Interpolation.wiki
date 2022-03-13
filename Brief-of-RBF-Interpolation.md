@@ -1,6 +1,7 @@
-RBF interpolation is a method for constructing a function from samples.<br>
+[RBF interpolation](https://en.wikipedia.org/wiki/Radial_basis_function_interpolation) is a method for constructing a function from samples.<br>
 <br>
-Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\phi" /> be an RBF, and let
+Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\phi" /> be an [RBF](https://en.wikipedia.org/wiki/Radial_basis_function),
+ and let
 <img src="https://latex.codecogs.com/svg.image?\inline&space;c_0,&space;c_1,&space;\cdots,&space;c_m" /> be sample inputs.<br>
 We will form <img src="https://latex.codecogs.com/svg.image?\inline&space;f(x)" /> as follows.<br>
 <img src="https://latex.codecogs.com/svg.image?f(x)=\sum_{i=0}^{m}w_i\phi(||x-c_i||)" /><br>
@@ -11,14 +12,17 @@ Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\Phi" /> be the
 <br>
 <img src="https://latex.codecogs.com/svg.image?\Phi=\begin{pmatrix}\phi(||c_1&space;-&space;c_1||)&space;&&space;\phi(||c_1&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_1&space;-&space;c_m||)&space;\\\phi(||c_2&space;-&space;c_1||)&space;&&space;\phi(||c_2&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_2&space;-&space;c_m||)&space;\\\vdots&space;&&space;\vdots&space;&&space;\ddots&space;&&space;\vdots&space;\\\phi(||c_m&space;-&space;c_1||)&space;&&space;\phi(||c_m&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_m&space;-&space;c_m||)&space;\\\end{pmatrix}" /><br>
 <br>
-Let <img src="https://latex.codecogs.com/svg.image?\inline&space;w=(w_1,&space;w_2,&space;\cdots,&space;w_m)" /> be weights, let <img src="https://latex.codecogs.com/svg.image?\inline&space;y=(y_1,&space;y_2,&space;\cdots,&space;y_m)" /> be sample outputs, and let <img src="https://latex.codecogs.com/svg.image?\inline&space;\lambda" /> be a parameter for weight decay.<br>
+Let <img src="https://latex.codecogs.com/svg.image?\inline&space;w=(w_1,&space;w_2,&space;\cdots,&space;w_m)" /> be weights, let <img src="https://latex.codecogs.com/svg.image?\inline&space;y=(y_1,&space;y_2,&space;\cdots,&space;y_m)" /> be sample outputs, and let <img src="https://latex.codecogs.com/svg.image?\inline&space;\lambda" /> be a parameter for 
+[weight decay](https://en.wikipedia.org/wiki/Tikhonov_regularization).<br>
 
 We can get the weights by solving the minimization problem below.<br>
 <br>
 <img src="https://latex.codecogs.com/svg.image?\min_{w}(||\Phi&space;w-y||^2&plus;\lambda&space;||w||^2)" /><br>
 <br>
 Let <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)=||\Phi&space;w-y||^2&plus;\lambda||w||^2" />.<br>
-Since <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)" /> is a quadratic form of <img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> and <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)\geq0" />, 
+Since <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)" /> is a 
+[quadratic form](https://en.wikipedia.org/wiki/Quadratic_form) of 
+<img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> and <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)\geq0" />, 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)" /> will be minimal when 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;\frac{\partial&space;g(w)}{\partial&space;w}=0" />.<br>
 <br>
