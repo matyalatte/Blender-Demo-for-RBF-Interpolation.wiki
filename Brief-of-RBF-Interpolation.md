@@ -12,7 +12,15 @@ Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\Phi" /> be the
 <br>
 <img src="https://latex.codecogs.com/svg.image?\Phi=\begin{pmatrix}\phi(||c_1&space;-&space;c_1||)&space;&&space;\phi(||c_1&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_1&space;-&space;c_m||)&space;\\\phi(||c_2&space;-&space;c_1||)&space;&&space;\phi(||c_2&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_2&space;-&space;c_m||)&space;\\\vdots&space;&&space;\vdots&space;&&space;\ddots&space;&&space;\vdots&space;\\\phi(||c_m&space;-&space;c_1||)&space;&&space;\phi(||c_m&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_m&space;-&space;c_m||)&space;\\\end{pmatrix}" /><br>
 <br>
-Let <img src="https://latex.codecogs.com/svg.image?\inline&space;w=(w_1,&space;w_2,&space;\cdots,&space;w_m)" /> be weights, let <img src="https://latex.codecogs.com/svg.image?\inline&space;y=(y_1,&space;y_2,&space;\cdots,&space;y_m)" /> be sample outputs, and let <img src="https://latex.codecogs.com/svg.image?\inline&space;\lambda" /> be a parameter for 
+Let <img src="https://latex.codecogs.com/svg.image?\inline&space;w=(w_1,&space;w_2,&space;\cdots,&space;w_m)" /> be weights, and let <img src="https://latex.codecogs.com/svg.image?\inline&space;y=(f(c_1),&space;f(c_2),&space;\cdots,&space;f(c_m))" /> be sample outputs.
+
+Then, <img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> should meet <img src="https://latex.codecogs.com/svg.image?\inline&space;\Phi&space;w=y" />.<br>
+<br>
+Since simply solving this equation may result in [overfitting](https://en.wikipedia.org/wiki/Overfitting), we impose a constraint such that the norm of 
+<img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> is small.<br>
+
+
+Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\lambda" /> be a parameter for 
 [weight decay](https://en.wikipedia.org/wiki/Tikhonov_regularization).<br>
 
 We can get the weights by solving the minimization problem below.<br>
