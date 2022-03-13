@@ -21,7 +21,7 @@ Since simply solving this equation may result in [overfitting](https://en.wikipe
 
 
 Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\lambda" /> be a parameter for 
-[weight decay](https://en.wikipedia.org/wiki/Tikhonov_regularization).<br>
+the constraint ([weight decay](https://en.wikipedia.org/wiki/Tikhonov_regularization)).<br>
 
 We can get the weights by solving the minimization problem below.<br>
 <br>
