@@ -2,9 +2,9 @@
 <br>
 Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\phi" /> be an [RBF](https://en.wikipedia.org/wiki/Radial_basis_function),
  and let
-<img src="https://latex.codecogs.com/svg.image?\inline&space;c_0,&space;c_1,&space;\cdots,&space;c_m" /> be sample inputs.<br>
+<img src="https://latex.codecogs.com/svg.image?\inline&space;c_1,&space;c_2,&space;\cdots,&space;c_m" /> be sample inputs.<br>
 We will form <img src="https://latex.codecogs.com/svg.image?\inline&space;f(x)" /> as follows.<br>
-<img src="https://latex.codecogs.com/svg.image?f(x)=\sum_{i=0}^{m}w_i\phi(||x-c_i||)" /><br>
+<img src="https://latex.codecogs.com/svg.image?f(x)=\sum_{i=1}^{m}w_i\phi(||x-c_i||)" /><br>
 <br>
 To use <img src="https://latex.codecogs.com/svg.image?\inline&space;f(x)" />, we need to get weights (<img src="https://latex.codecogs.com/svg.image?\inline&space;w_i" />).<br>
 <br>
