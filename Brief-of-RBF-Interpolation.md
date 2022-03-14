@@ -16,14 +16,14 @@ Let <img src="https://latex.codecogs.com/svg.image?\inline&space;w=(w_1,&space;w
 
 Then, <img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> should meet <img src="https://latex.codecogs.com/svg.image?\inline&space;\Phi&space;w=y" />.<br>
 <br>
-Since simply solving this equation may result in [overfitting](https://en.wikipedia.org/wiki/Overfitting), we impose a constraint such that the norm of 
+Since simply solving the above equation may result in [overfitting](https://en.wikipedia.org/wiki/Overfitting), we impose a constraint such that the norm of 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> is small.<br>
 
 
 Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\lambda" /> be a parameter for 
 the constraint ([weight decay](https://en.wikipedia.org/wiki/Tikhonov_regularization)).<br>
 
-We can get the weights by solving the minimization problem below.<br>
+We can get the weights by solving a minimization problem below.<br>
 <br>
 <img src="https://latex.codecogs.com/svg.image?\min_{w}(||\Phi&space;w-y||^2&plus;\lambda&space;||w||^2)" /><br>
 <br>
