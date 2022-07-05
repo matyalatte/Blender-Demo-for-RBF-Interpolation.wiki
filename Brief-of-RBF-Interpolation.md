@@ -30,7 +30,7 @@ We can get the weights by solving a minimization problem below.<br>
 Let <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)=||\Phi&space;w-y||^2&plus;\lambda||w||^2" />.<br>
 Since <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)" /> is a 
 [quadratic form](https://en.wikipedia.org/wiki/Quadratic_form) of 
-<img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> and <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)\geq0" />, 
+<img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> and convex downward, 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;g(w)" /> will be minimal when 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;\frac{\partial&space;g(w)}{\partial&space;w}=0" />.<br>
 <br>
