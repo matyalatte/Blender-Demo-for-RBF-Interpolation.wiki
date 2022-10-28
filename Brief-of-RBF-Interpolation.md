@@ -6,17 +6,18 @@ Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\phi" /> be an 
 We will form <img src="https://latex.codecogs.com/svg.image?\inline&space;f(x)" /> as follows.<br>
 <img src="https://latex.codecogs.com/svg.image?f(x)=\sum_{i=1}^{m}w_i\phi(||x-c_i||)" /><br>
 <br>
-To use <img src="https://latex.codecogs.com/svg.image?\inline&space;f(x)" />, we need to get weights (<img src="https://latex.codecogs.com/svg.image?\inline&space;w_i" />).<br>
+To use <img src="https://latex.codecogs.com/svg.image?\inline&space;f(x)" />, we need to determine weights (<img src="https://latex.codecogs.com/svg.image?\inline&space;w_i" />) from samples.<br>
 <br>
 Let <img src="https://latex.codecogs.com/svg.image?\inline&space;\Phi" /> be the matrix below.<br>
 <br>
 <img src="https://latex.codecogs.com/svg.image?\Phi=\begin{pmatrix}\phi(||c_1&space;-&space;c_1||)&space;&&space;\phi(||c_1&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_1&space;-&space;c_m||)&space;\\\phi(||c_2&space;-&space;c_1||)&space;&&space;\phi(||c_2&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_2&space;-&space;c_m||)&space;\\\vdots&space;&&space;\vdots&space;&&space;\ddots&space;&&space;\vdots&space;\\\phi(||c_m&space;-&space;c_1||)&space;&&space;\phi(||c_m&space;-&space;c_2||)&space;&&space;\cdots&space;&&space;\phi(||c_m&space;-&space;c_m||)&space;\\\end{pmatrix}" /><br>
 <br>
-Let <img src="https://latex.codecogs.com/svg.image?\inline&space;w=(w_1,&space;w_2,&space;\cdots,&space;w_m)" /> be weights, and let <img src="https://latex.codecogs.com/svg.image?\inline&space;y=(f(c_1),&space;f(c_2),&space;\cdots,&space;f(c_m))" /> be sample outputs.
+Let <img src="https://latex.codecogs.com/svg.image?\inline&space;w=(w_1,&space;w_2,&space;\cdots,&space;w_m)" /> be weights, and let <img src="https://latex.codecogs.com/svg.image?\inline&space;y=(y_1,&space;y_2,&space;\cdots,&space;y_m)" /> be sample outputs.
 
-Then, <img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> should meet <img src="https://latex.codecogs.com/svg.image?\inline&space;\Phi&space;w=y" />.<br>
+Then, <img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> should meet <img src="https://latex.codecogs.com/svg.image?\inline&space;\Phi&space;w=y" /> because we want <img src="https://latex.codecogs.com/svg.image?\inline&space;f(x)"/> such that 
+<img src="https://latex.codecogs.com/svg.image?\inline&space;f(c_i)=y_i"/>.<br>
 <br>
-Since simply solving the above equation may result in [overfitting](https://en.wikipedia.org/wiki/Overfitting), we impose a constraint such that the norm of 
+Since simply solving the equation may result in [overfitting](https://en.wikipedia.org/wiki/Overfitting), we impose a constraint such that the norm of 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;w" /> is small.<br>
 
 
